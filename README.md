@@ -1,98 +1,103 @@
-# PROJEK PORTFOLIO ZAIN AHMAD FAHREZI
+# Akshat Tiwari Portfolio
 
-Ini adalah proyek React yang dikembangkan menggunakan Vite — sebuah build tool modern dengan performa tinggi, dukungan Hot Module Replacement (HMR), dan waktu pengembangan yang cepat. Proyek ini menampilkan portfolio interaktif dengan elemen 3D dan animasi yang halus.
+Personal portfolio website for **Akshat Tiwari**, a Full Stack Developer and AI/ML enthusiast building web apps, machine learning projects, and interactive 3D experiences.
 
-> ⚠️ Proyek ini masih dalam **tahap pengembangan aktif**. Mohon tidak menyalin, menjiplak, atau mendistribusikan ulang sebagian atau seluruh isi proyek ini **tanpa mencantumkan sumber atau izin dari pembuat.**
+Live site: [akshat-tiwari.vercel.app](https://akshat-tiwari.vercel.app)  
+GitHub: [AkShat17Tiwari](https://github.com/AkShat17Tiwari)  
+LinkedIn: [akshat-tiwari-2b642b26b](https://www.linkedin.com/in/akshat-tiwari-2b642b26b)
 
----
+## About
 
-## 📆 Teknologi yang Digunakan
+This portfolio showcases my projects, skills, certifications, and contact options in a polished React experience. It includes animated sections, optional 3D visuals, project cards, certificate previews, and a contact area connected to my profile links.
 
-### Core & Frontend
-* ⚛️ [React](https://react.dev/)
-* ⚡ [Vite](https://vitejs.dev/)
-* 💨 [Tailwind CSS](https://tailwindcss.com/)
-* 🧪 [ESLint](https://eslint.org/)
+## Featured Projects
 
-### Backend & Database
-* 🔥 [Supabase](https://supabase.com/)
+- **FluentForm** - Enterprise-grade pronunciation coaching platform using a NestJS gateway and FastAPI AI engine.
+- **SwiftTray** - Food ordering and delivery application built with TypeScript, React, and Node.js.
+- **Bookify** - Book management and reading platform with an HTML, CSS, and JavaScript frontend.
+- **AirDraw** - Gesture-based drawing app powered by webcam hand tracking.
+- **HandConnect** - Real-time hand gesture recognition system for touchless interaction.
+- **Snake Game** - Classic Snake game built with Python and Pygame.
+- **Iron Man 3D** - Interactive 3D model experience using TypeScript, Three.js, and WebGL.
+- **Big Bang Visualization** - Immersive 3D visualization built with TypeScript, React, and Three.js.
+- **Brain Tumor Detection Using CNN** - Deep learning project for MRI-based tumor detection.
+- **Seeds Classification** - Machine learning classification project using Python and Jupyter.
 
-### Animasi & 3D
-* 🧊 [Three.js](https://threejs.org/) & [React Three Fiber](https://docs.pmnd.rs/react-three-fiber)
-* 🎬 [Framer Motion](https://www.framer.com/motion/)
-* 🎭 [GSAP](https://greensock.com/gsap/)
+## Certifications
 
----
+- **Machine Learning Using Python** - Simplilearn SkillUp, Apr 2026
+- **GenAI Powered Data Analytics Job Simulation** - Tata, May 2026
+- **Data Analytics Job Simulation** - Deloitte, May 2026
 
-## 🛠️ Cara Menjalankan Proyek Ini
+## Tech Stack
 
-1. **Clone repositori ini:**
+**Frontend:** React, JavaScript, TypeScript, HTML5, CSS3, Tailwind CSS, Next.js  
+**Backend:** Node.js, Express, NestJS, FastAPI  
+**AI/ML:** Python, TensorFlow, CNNs, Scikit-learn, Pandas, Jupyter  
+**3D and Motion:** Three.js, React Three Fiber, Spline, Framer Motion, GSAP  
+**Database and Tools:** MongoDB, PostgreSQL, Supabase, Git, GitHub, Vercel, Figma
 
-   ```bash
-   git clone https://github.com/username/zain-portofolio.git
-   cd zain-portofolio
-   ```
+## Features
 
-2. **Install dependencies:**
+- Responsive single-page portfolio
+- Animated hero, about, project, certificate, and contact sections
+- Optional 3D assets for supported devices
+- Project showcase with GitHub links
+- Certificate preview and PDF download support
+- Contact form with Supabase support and email fallback
+- GitHub and LinkedIn profile buttons
 
-   ```bash
-   npm install
-   ```
+## Run Locally
 
-3. **Konfigurasi Environment:**
+Clone the repository:
 
-   Salin file `.env.example` menjadi `.env`:
-   ```bash
-   cp .env.example .env
-   ```
-   *Pastikan variabel environment untuk Supabase sudah terisi dengan benar.*
+```bash
+git clone https://github.com/AkShat17Tiwari/akshat-tiwari.git
+cd akshat-tiwari
+```
 
-4. **Jalankan project secara lokal:**
+Install dependencies:
 
-   ```bash
-   npm run dev
-   ```
+```bash
+npm install
+```
 
-   Setelah itu buka browser ke: [http://localhost:5173](http://localhost:5173)
+Start the development server:
 
-5. **Build untuk produksi (opsional):**
+```bash
+npm run dev
+```
 
-   ```bash
-   npm run build
-   ```
+Open [http://localhost:5173](http://localhost:5173) in your browser.
 
----
+Build for production:
 
-## ❗ Hak Cipta & Lisensi
+```bash
+npm run build
+```
 
-Proyek ini adalah karya asli milik **Zain Ahmad Fahrezi** dan hanya diperbolehkan untuk digunakan sebagai referensi pribadi.
+Preview the production build:
 
-🚫 **Dilarang keras menjiplak, mengupload ulang, atau menggunakan sebagian/keseluruhan kode tanpa mencantumkan sumber atau tanpa izin.**
+```bash
+npm run preview
+```
 
-📄 Untuk informasi lisensi atau kerja sama, silakan hubungi saya langsung melalui GitHub.
+## Environment Variables
 
----
+Supabase is optional for local display because the portfolio includes fallback project and certificate data. To enable database-backed messages or admin features, create a `.env` file based on `.env.example` and configure the required Supabase values.
 
-## 📌 Catatan Tambahan
+## Deployment
 
-Jika kamu ingin mengembangkan proyek ini lebih lanjut atau menggunakan sebagian ide/kodenya, **wajib mencantumkan sumber dengan link ke repositori ini**.
+The site is deployed on Vercel:
 
-Terima kasih sudah menghargai karya pengembang! 🙏
+[https://akshat-tiwari.vercel.app](https://akshat-tiwari.vercel.app)
 
----
+## Contact
 
-## 💖 Dukung Pengembang
+- Email: [akshatr147@gmail.com](mailto:akshatr147@gmail.com)
+- GitHub: [github.com/AkShat17Tiwari](https://github.com/AkShat17Tiwari)
+- LinkedIn: [linkedin.com/in/akshat-tiwari-2b642b26b](https://www.linkedin.com/in/akshat-tiwari-2b642b26b)
 
-Jika kamu merasa proyek ini bermanfaat dan ingin memberikan dukungan:
+## License
 
-* 💳 **Dana:** 0896-0433-2830
-* 🏦 **Rekening BRI:** 0342 0107 8321 503 a.n. Zain Ahmad Fahrezi
-* 🅿️ **PayPal:** [paypal.me/zainahmadfahrezi](https://paypal.me/zainahmadfahrezi)
-
-Setiap dukungan sangat berarti dan membantu saya untuk terus mengembangkan proyek-proyek open source lainnya. Terima kasih! 🙌
-
-## 🌐 Sosial Media
-
-* 💼 [LinkedIn](https://www.linkedin.com/in/zainahmadfahrezi)
-* 📸 Instagram: [@zain.ahmadf](https://www.instagram.com/zain.ahmadf)
-* 🎥 TikTok: [@zainahmad.f](https://www.tiktok.com/@zainahmad.f)
+This repository contains my personal portfolio. You may use it for learning and reference, but please do not copy or redistribute it as your own work.
